@@ -1,0 +1,8 @@
+{
+  "algorithm": "XGBoost",
+  "training_date": "2026-07-15",
+  "validation_mae": 16.03,
+  "validation_rmse": 21.12,
+  "validation_r2": 0.743,
+  "n_features": 24
+}
