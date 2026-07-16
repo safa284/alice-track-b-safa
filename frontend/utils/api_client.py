@@ -21,3 +21,12 @@ def predict(engine_id: int, cycle: int, features: dict):
         return False, r.text
     except requests.exceptions.RequestException as e:
         return False, str(e)
+    
+def explain(n: int = 10):
+    try:
+        r = requests.get(f"{BACKEND_URL}/explain", params={"n": n}, timeout=5)
+        if r.status_code == 200:
+            return True, r.json()
+        return False, r.text
+    except requests.exceptions.RequestException as e:
+        return False, str(e)

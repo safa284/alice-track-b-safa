@@ -14,3 +14,11 @@ class PredictResponse(BaseModel):
     predicted_rul: float
     risk_level: str
     recommendation: str
+
+from typing import List
+
+
+class ExplainResponse(BaseModel):
+    top_features: List[dict]
+    method: str
+    note: str
